@@ -1,0 +1,1 @@
+export const ENDPOINTS_CONFIG = Symbol('ENDPOINTS_CONFIG');
